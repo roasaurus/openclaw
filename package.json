@@ -1,6 +1,6 @@
 {
   "name": "@roasaurus/openclaw-roasaurus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "ROASaurus for OpenClaw: the ROASaurus MCP server (OAuth) plus skills for ad audits, wasted spend and tracking health.",
   "homepage": "https://roasaurus.com/integrations/mcp/openclaw",
