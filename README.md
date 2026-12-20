@@ -1,7 +1,8 @@
 # ROASaurus for OpenClaw
 
 Connects OpenClaw to the ROASaurus MCP server (`https://app.roasaurus.com/mcp`, OAuth 2.1 with dynamic client
-registration) and adds three skills: ads-audit, wasted-spend and tracking-health.
+registration) and adds 22 skills for webshop profit, ads, customers, products, search, costs and tracking (the same skills
+as the ROASaurus plugins for Claude Code, Gemini CLI and Grok Build; their README lists them).
 
 After installing, sign in once: in the Control UI, open the ROASaurus plugin page and choose **Connect** under
 **Accounts** (this needs an administrator connection).
